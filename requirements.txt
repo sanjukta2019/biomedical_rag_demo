@@ -1,6 +1,17 @@
+numpy
+tqdm
 spacy
 scispacy
 sentence-transformers
-faiss-cpu
-transformers
 torch
+llama-cpp-python
+
+
+wget -O models/phi-2.Q4_K_M.gguf \
+https://huggingface.co/TheBloke/phi-2-GGUF/resolve/main/phi-2.Q4_K_M.gguf
+export HF_TOKEN=hf_xxxxxxxxxxxxxxxxxxx
+
+python -m huggingface_hub.cli login
+
+pip install https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_ner_bc5cdr_md-0.5.4.tar.gz
+pip install llama-cpp-python

@@ -1,16 +1,25 @@
+
 {
-  "remove_entities": [],
+  "remove_entities": ["tumor"],
   "correct_entities": [
-    {
-      "original": "Metformin",
-      "corrected": "Metformin",
-      "label": "DRUG"
-    },
     {
       "original": "Insulin",
       "corrected": "Insulin",
       "label": "DRUG"
     }
   ],
-  "add_relations": []
+  "add_relations": [
+    {
+      "head": "Metformin",
+      "relation": "TREATS",
+      "tail": "diabetes",
+      "evidence": "Metformin is commonly used for diabetes treatment."
+    },
+    {
+      "head": "Insulin",
+      "relation": "TREATS",
+      "tail": "diabetes",
+      "evidence": "Insulin is another drug used in diabetes."
+    }
+  ]
 }
